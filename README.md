@@ -111,22 +111,23 @@ Select one or more events and activate your workflow. The node automatically reg
 
 ### Supported events
 
-| Event                    | Description                                         |
-| ------------------------ | --------------------------------------------------- |
-| `conversation.created`   | A new conversation starts                           |
-| `message.received`       | A visitor sends a message                           |
-| `message.sent`           | An agent sends a message                            |
-| `message.updated`        | A message is edited                                 |
-| `conversation.resolved`  | A conversation is resolved                          |
-| `agent.assigned`         | An agent is assigned to a conversation              |
-| `contact.created`        | A contact is created                                |
-| `contact.updated`        | Contact information changes                         |
-| `contact.form.submitted` | A visitor submits a contact or offline form         |
-| `tag.assigned`           | A tag is added to a conversation or contact         |
-| `tag.removed`            | A tag is removed from a conversation or contact     |
-| `custom.data.assigned`   | Custom data is added to a conversation or contact   |
-| `custom.data.removed`    | Custom data is removed from a conversation or contact |
-| `automation.triggered`   | An automation rule runs                             |
+| Event                                  | Description                                           |
+| -------------------------------------- | ----------------------------------------------------- |
+| `conversation.created`                 | A new conversation starts                             |
+| `message.received`                     | A visitor sends a message                             |
+| `message.sent`                         | An agent sends a message                              |
+| `message.updated`                      | A message is edited                                   |
+| `conversation.resolved`                | A conversation is resolved                            |
+| `conversation.human_handoff_requested` | A conversation is flagged for human assistance        |
+| `agent.assigned`                       | An agent is assigned to a conversation                |
+| `contact.created`                      | A contact is created                                  |
+| `contact.updated`                      | Contact information changes                           |
+| `contact.form.submitted`               | A visitor submits a contact or offline form           |
+| `tag.assigned`                         | A tag is added to a conversation or contact           |
+| `tag.removed`                          | A tag is removed from a conversation or contact       |
+| `custom.data.assigned`                 | Custom data is added to a conversation or contact     |
+| `custom.data.removed`                  | Custom data is removed from a conversation or contact |
+| `automation.triggered`                 | An automation rule runs                               |
 
 ### Example webhook payload
 
